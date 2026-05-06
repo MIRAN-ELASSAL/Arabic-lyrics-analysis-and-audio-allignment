@@ -1,0 +1,7 @@
+.env
+/audio/
+/.ipynb_checkpoints/
+/nltk_data/
+lyrics_with_emotions.csv
+lyrics.csv
+/out
